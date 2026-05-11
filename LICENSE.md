@@ -10,7 +10,7 @@
 
 ---
 
-## ✨ Features
+## ✨ Features:
 
 - **Advanced Gameplay Enhancements** – Unlock premium capabilities
 - **Real-Time Performance Optimization** – Smooth and stable operation
